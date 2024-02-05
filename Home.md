@@ -26,7 +26,7 @@
 ->It calculates the hash value and checks the integrity(SHA1/MD5)
 ![image](https://github.com/ddeepika42/FTK-IMAGER/assets/59677495/d791f04c-fbb4-4a5c-be57-aa5f9cd20d20)
 
-## Go to files ---> Choose Image File mounting   
+## Step 7. Go to files ---> Choose Image File mounting   
 ![image](https://github.com/ddeepika42/FTK-IMAGER/assets/59677495/8ba15bd4-f433-4d3a-a4eb-d35bbcc5c498)
 
 -Choose an image from the destination folder and mount the image file.
@@ -36,6 +36,11 @@ The files present in the pendrive gets copied in the destination source
 ![image](https://github.com/ddeepika42/FTK-IMAGER/assets/59677495/f57cf90f-2444-4534-b476-8dc02338042a)
 
 ![image](https://github.com/ddeepika42/FTK-IMAGER/assets/59677495/382fb609-ab5d-4648-b207-ae2f283c93ea)
+
+## Step 8. To view the deleted data in FTK 
+-View ---> Evidence Tree
+![image](https://github.com/ddeepika42/FTK-IMAGER/assets/59677495/da0dbff0-328f-4268-b7f5-8993e97d6094)
+
 
 
  
